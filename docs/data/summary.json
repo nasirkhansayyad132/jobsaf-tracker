@@ -1,111 +1,105 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T11:23:24.811Z",
-  "today": "2026-12-26",
-  "total_jobs": 369,
-  "source_count": 16,
+  "generated_at": "2026-12-27T11:32:17.096Z",
+  "today": "2026-12-27",
+  "total_jobs": 368,
+  "source_count": 15,
   "sources": [
     {
       "name": "acbar",
       "count": 20,
       "oldest_seen_at": "2026-12-25T11:54:42Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     },
     {
       "name": "freelancer",
       "count": 4,
       "oldest_seen_at": "2026-12-25T11:54:42Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     },
     {
       "name": "gotranscript",
       "count": 4,
-      "oldest_seen_at": "2026-12-26T11:23:06Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "oldest_seen_at": "2026-12-27T11:31:59Z",
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     },
     {
       "name": "himalayas",
-      "count": 129,
-      "oldest_seen_at": "2026-12-12T19:57:56Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "count": 136,
+      "oldest_seen_at": "2026-12-14T21:24:06Z",
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     },
     {
       "name": "impactpool",
       "count": 5,
-      "oldest_seen_at": "2026-12-26T11:23:06Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "oldest_seen_at": "2026-12-27T11:31:59Z",
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     },
     {
       "name": "jobicy",
-      "count": 25,
-      "oldest_seen_at": "2026-12-12T19:57:56Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "count": 26,
+      "oldest_seen_at": "2026-12-13T19:33:30Z",
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     },
     {
       "name": "jobs.af",
-      "count": 15,
-      "oldest_seen_at": "2026-12-26T11:23:06Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
-    },
-    {
-      "name": "kaarobar",
-      "count": 1,
-      "oldest_seen_at": "2026-12-26T11:23:06Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "count": 14,
+      "oldest_seen_at": "2026-12-27T11:31:59Z",
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     },
     {
       "name": "meridial",
       "count": 5,
-      "oldest_seen_at": "2026-12-26T11:23:06Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "oldest_seen_at": "2026-12-27T11:31:59Z",
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     },
     {
       "name": "remoteok",
-      "count": 14,
+      "count": 15,
       "oldest_seen_at": "2026-12-19T10:25:31Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     },
     {
       "name": "remotive",
       "count": 2,
-      "oldest_seen_at": "2026-12-26T11:23:06Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "oldest_seen_at": "2026-12-27T11:31:59Z",
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     },
     {
       "name": "wazifaha",
-      "count": 2,
+      "count": 3,
       "oldest_seen_at": "2026-12-24T11:54:23Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     },
     {
       "name": "welocalize",
       "count": 2,
-      "oldest_seen_at": "2026-12-26T11:23:06Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "oldest_seen_at": "2026-12-27T11:31:59Z",
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     },
     {
       "name": "weworkremotely",
-      "count": 134,
-      "oldest_seen_at": "2026-12-12T19:57:56Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "count": 125,
+      "oldest_seen_at": "2026-12-13T19:33:30Z",
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     },
     {
       "name": "workable",
       "count": 2,
       "oldest_seen_at": "2026-12-04T05:28:57Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     },
     {
       "name": "workingnomads",
       "count": 5,
-      "oldest_seen_at": "2026-12-26T11:23:06Z",
-      "latest_seen_at": "2026-12-26T11:23:06Z"
+      "oldest_seen_at": "2026-12-27T11:31:59Z",
+      "latest_seen_at": "2026-12-27T11:31:59Z"
     }
   ],
-  "new_count": 6,
-  "expiring_today_count": 4,
-  "expiring_soon_count": 6,
-  "tech_banking_count": 4,
+  "new_count": 17,
+  "expiring_today_count": 1,
+  "expiring_soon_count": 9,
+  "tech_banking_count": 5,
   "remote_count": 326,
   "language_count": 21,
   "source_health": [
@@ -113,17 +107,17 @@
       "source": "jobs.af",
       "kind": "afghanistan",
       "status": "healthy",
-      "checked_at": "2026-12-26T11:23:24Z",
-      "listed": 144,
-      "relevant": 15,
+      "checked_at": "2026-12-27T11:32:16Z",
+      "listed": 157,
+      "relevant": 14,
       "reason": null
     },
     {
       "source": "acbar",
       "kind": "afghanistan",
       "status": "healthy",
-      "checked_at": "2026-12-26T11:23:24Z",
-      "listed": 241,
+      "checked_at": "2026-12-27T11:32:16Z",
+      "listed": 244,
       "relevant": 23,
       "reason": null
     },
@@ -131,25 +125,25 @@
       "source": "kaarobar",
       "kind": "afghanistan",
       "status": "healthy",
-      "checked_at": "2026-12-26T11:23:24Z",
-      "listed": 235,
-      "relevant": 19,
+      "checked_at": "2026-12-27T11:32:16Z",
+      "listed": 223,
+      "relevant": 17,
       "reason": null
     },
     {
       "source": "wazifaha",
       "kind": "afghanistan",
       "status": "partial",
-      "checked_at": "2026-12-26T11:23:24Z",
-      "listed": 245,
-      "relevant": 19,
-      "reason": "8/245 detail enrichments failed"
+      "checked_at": "2026-12-27T11:32:16Z",
+      "listed": 248,
+      "relevant": 20,
+      "reason": "8/248 detail enrichments failed"
     },
     {
       "source": "impactpool",
       "kind": "afghanistan",
       "status": "partial",
-      "checked_at": "2026-12-26T11:23:24Z",
+      "checked_at": "2026-12-27T11:32:16Z",
       "listed": 31,
       "relevant": 5,
       "reason": "4/31 detail enrichments failed"
@@ -158,25 +152,25 @@
       "source": "himalayas",
       "kind": "remote",
       "status": "healthy",
-      "checked_at": "2026-12-26T11:23:24Z",
-      "listed": 520,
-      "relevant": 191,
+      "checked_at": "2026-12-27T11:32:16Z",
+      "listed": 504,
+      "relevant": 175,
       "reason": null
     },
     {
       "source": "remoteok",
       "kind": "remote",
       "status": "healthy",
-      "checked_at": "2026-12-26T11:23:24Z",
+      "checked_at": "2026-12-27T11:32:16Z",
       "listed": 100,
-      "relevant": 5,
+      "relevant": 6,
       "reason": null
     },
     {
       "source": "remotive",
       "kind": "remote",
       "status": "healthy",
-      "checked_at": "2026-12-26T11:23:24Z",
+      "checked_at": "2026-12-27T11:32:16Z",
       "listed": 11,
       "relevant": 3,
       "reason": null
@@ -185,16 +179,16 @@
       "source": "weworkremotely",
       "kind": "remote",
       "status": "healthy",
-      "checked_at": "2026-12-26T11:23:24Z",
-      "listed": 977,
-      "relevant": 232,
+      "checked_at": "2026-12-27T11:32:16Z",
+      "listed": 957,
+      "relevant": 221,
       "reason": null
     },
     {
       "source": "jobicy",
       "kind": "remote",
       "status": "healthy",
-      "checked_at": "2026-12-26T11:23:24Z",
+      "checked_at": "2026-12-27T11:32:16Z",
       "listed": 113,
       "relevant": 7,
       "reason": null
@@ -203,8 +197,8 @@
       "source": "workingnomads",
       "kind": "remote",
       "status": "healthy",
-      "checked_at": "2026-12-26T11:23:24Z",
-      "listed": 36,
+      "checked_at": "2026-12-27T11:32:16Z",
+      "listed": 35,
       "relevant": 6,
       "reason": null
     },
@@ -212,7 +206,7 @@
       "source": "meridial",
       "kind": "language",
       "status": "healthy",
-      "checked_at": "2026-12-26T11:23:24Z",
+      "checked_at": "2026-12-27T11:32:16Z",
       "listed": 817,
       "relevant": 5,
       "reason": null
@@ -221,7 +215,7 @@
       "source": "sigma",
       "kind": "language",
       "status": "healthy",
-      "checked_at": "2026-12-26T11:23:24Z",
+      "checked_at": "2026-12-27T11:32:16Z",
       "listed": 19,
       "relevant": 0,
       "reason": null
@@ -230,7 +224,7 @@
       "source": "welocalize",
       "kind": "language",
       "status": "healthy",
-      "checked_at": "2026-12-26T11:23:24Z",
+      "checked_at": "2026-12-27T11:32:16Z",
       "listed": 419,
       "relevant": 2,
       "reason": null
@@ -239,25 +233,25 @@
       "source": "mercor",
       "kind": "language",
       "status": "partial",
-      "checked_at": "2026-12-26T11:23:24Z",
+      "checked_at": "2026-12-27T11:32:16Z",
       "listed": 366,
       "relevant": 0,
-      "reason": "36/366 detail enrichments failed"
+      "reason": "33/366 detail enrichments failed"
     },
     {
       "source": "freelancer",
       "kind": "language",
       "status": "healthy",
-      "checked_at": "2026-12-26T11:23:24Z",
-      "listed": 53,
-      "relevant": 3,
+      "checked_at": "2026-12-27T11:32:16Z",
+      "listed": 52,
+      "relevant": 2,
       "reason": null
     },
     {
       "source": "gotranscript",
       "kind": "language",
       "status": "healthy",
-      "checked_at": "2026-12-26T11:23:24Z",
+      "checked_at": "2026-12-27T11:32:16Z",
       "listed": 4,
       "relevant": 4,
       "reason": null
@@ -266,37 +260,49 @@
       "source": "workable",
       "kind": "language",
       "status": "partial",
-      "checked_at": "2026-12-26T11:23:24Z",
+      "checked_at": "2026-12-27T11:32:16Z",
       "listed": 62,
       "relevant": 1,
       "reason": "afghanistan page 1: HTTP 429 for https://jobs.workable.com/api/v1/jobs?query=afghanistan&workplace=remote"
     }
   ],
   "new_job_ids": [
-    "1e05829a7ab0bac1",
-    "656a0bca495c7e1f",
-    "d1f0ba0ba7cdfe51",
-    "c9bd36593009fa0c",
-    "d32232f8e3d2b038",
-    "3d02be7069ff3580"
+    "0d7aa8cef37aeb65",
+    "a75bad12577a6890",
+    "ea1ea33f3d345a43",
+    "c6270dea31486566",
+    "37ed768f9785def8",
+    "de300ff03fbb6778",
+    "77a74e979375cec4",
+    "6552240cf19c7adf",
+    "1f397b3f17e435ed",
+    "c1898869841d3728",
+    "45f04633a05233a1",
+    "e9c4b00b60387145",
+    "b5ecf523e95ed820",
+    "c13463b00177cb9d",
+    "fe5ec6aeac8f5f9d",
+    "ce6875da35244440",
+    "b46591cd0bbf83c2"
   ],
   "expiring_today_ids": [
-    "a1e2ff3dcb8ba5ff",
-    "b1ec223a13cdcb25",
-    "c6020037b8825013",
-    "0b6eca5ff716b9f3"
+    "cfaca443f3de1e5e"
   ],
   "expiring_soon_ids": [
-    "cfaca443f3de1e5e",
     "5dd9be136d2ee2cb",
     "c43db96c492834fd",
     "a8a040d03b6a02c1",
     "8553875f4fe5c3d3",
-    "562aa6293d2afe99"
+    "562aa6293d2afe99",
+    "a973ec26b5080216",
+    "cc8cbfd154efcb14",
+    "209fa2bdaada677c",
+    "31fc6c7864d5a748"
   ],
   "tech_banking_job_ids": [
     "c43db96c492834fd",
     "19d47c40fb4cc027",
+    "0d7aa8cef37aeb65",
     "387d4061bdc0e784",
     "e5a4fcc42415a215"
   ]
